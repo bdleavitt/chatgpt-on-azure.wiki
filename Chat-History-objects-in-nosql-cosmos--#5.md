@@ -1,5 +1,8 @@
 NoSQL representation of a historical chat history:
 
+![image](https://github.com/bdleavitt/chatgpt-on-azure/assets/4627066/16ed41d2-e932-48ae-88c4-08776229228d)
+
+
 * partition key = user_id (user of the authenticated guid from AAD?)
 * unique key = user_id/conversation_id
 * include timestamps (created, last updated)
